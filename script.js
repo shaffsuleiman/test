@@ -1,4 +1,5 @@
 // Enhanced Demo Section Functionality
+// Random change: Added a comment
 document.addEventListener('DOMContentLoaded', function() {
   // Mobile Menu Toggle
   const mobileMenuToggle = document.querySelector('.mobile-menu-toggle');
